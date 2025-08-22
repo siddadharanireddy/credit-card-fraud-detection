@@ -1,0 +1,14 @@
+# Ignore dataset
+creditcard.csv
+
+# Ignore cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore virtual environments
+venv/
+.env/
+
+# Ignore Jupyter notebooks checkpoints (if used)
+.ipynb_checkpoints/
